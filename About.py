@@ -1,6 +1,7 @@
 from PySide6.QtCore import Qt
 from PySide6.QtGui import QColor, QPainter, QPixmap
 from PySide6.QtWidgets import QDialog, QLabel, QVBoxLayout
+from matplotlib.pyplot import title
 
 
 class AboutWindow(QDialog):
@@ -12,7 +13,7 @@ class AboutWindow(QDialog):
         github_url = "https://github.com/tman900/HW5"
 
         title = QLabel("Heat Transfer Simulator")
-        title.setStyleSheet("font-size: 24px; font-weight: bold; color: #172B40;")
+        title.setStyleSheet("font-size: 24px; font-weight: bold; color: #F2F5F8;")
 
         illustration = QLabel()
         illustration.setPixmap(self.create_illustration())
